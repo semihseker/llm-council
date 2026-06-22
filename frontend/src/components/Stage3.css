@@ -3,6 +3,33 @@
   border-color: #c8e6c8;
 }
 
+.stage3-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.stage3-header .stage-title {
+  margin: 0;
+}
+
+.download-button {
+  padding: 6px 14px;
+  background: #2d8a2d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.download-button:hover {
+  background: #1f6b1f;
+}
+
 .final-response {
   background: #ffffff;
   padding: 20px;
